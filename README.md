@@ -5,7 +5,7 @@ I'm **Maciej Wochna** – a lawyer who discovered that data tells the most compe
 > "The intersection of law and data is where true innovation happens."
 
 ### **My Journey**
-* **Now:** Data Engineer at Onex Group, crafting digital experiences through data
+* **Now:** BI Consultant/Data Engineer, crafting digital experiences through data
 * **Before:** Senior Public Procurement Specialist who saw the power of data beyond regulations
 
 ### **What I Create**
