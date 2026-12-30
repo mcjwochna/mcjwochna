@@ -1,6 +1,6 @@
 ### Hi, I'm Maciej.
 
-I build financial reports that executives use every day, with Power BI and Microsoft Fabric.
+I find out what executives need to know, then build the report that answers it.
 
 Before data, I spent ten years in public procurement. I still read the requirements first.
 
